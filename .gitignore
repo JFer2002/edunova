@@ -1,0 +1,21 @@
+﻿# Variables de entorno y credenciales sensibles (Supabase / APIs)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dependencias y paquetes autogenerados
+node_modules/
+package-lock.json
+
+# Archivos temporales y configuracion local de editores
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
